@@ -1,0 +1,5 @@
+server:
+  port: 8080
+
+okved:
+  url: https://github.com/bergstar/testcase/raw/master/okved.json
